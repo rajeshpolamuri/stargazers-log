@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", sans-serif;
+  color: #202c29;
+  background: #f3f5ef;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(2rem, 8vw, 6rem) 1.25rem;
+  background: linear-gradient(135deg, #f3f5ef 0%, #e8eee8 100%);
+}
+
+main {
+  width: min(100%, 680px);
+  margin: 0 auto;
+}
+
+header {
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #293d37;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #557166;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 8vw, 4rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+header > p:last-child {
+  margin: 0.85rem 0 0;
+  color: #53635d;
+}
+
+#starred {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#starred li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #cbd4cd;
+}
+
+.repo-name {
+  color: #17664e;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.starred-date {
+  flex: 0 0 auto;
+  color: #65756d;
+  font-size: 0.875rem;
+}
+
+.status {
+  color: #65756d;
+}
+
+@media (max-width: 480px) {
+  #starred li {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
